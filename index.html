@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US">
+  <!--<![endif]-->
+
+  <head>
+    <meta charset="utf-8" />
+    <title>Index Page</title>
+
+    <meta name="author" content="themesflat.com" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1"
+    />
+    <meta name="description" content="" />
+
+    <!-- font -->
+    <link rel="stylesheet" href="fonts/fonts.css" />
+    <link rel="stylesheet" href="fonts/font-icons.css" />
+    <!-- css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" type="text/css" href="css/styles.css" />
+
+    <!-- Favicon and Touch Icons  -->
+    <link rel="shortcut icon" href="" />
+    <link rel="apple-touch-icon-precomposed" href="" />
+
+    <style>
+      .electro-showcase-section {
+        position: relative;
+        padding: 110px 0;
+        background: radial-gradient(
+            circle at top left,
+            rgba(37, 99, 235, 0.08),
+            transparent 24%
+          ),
+          radial-gradient(
+            circle at bottom right,
+            rgba(6, 182, 212, 0.08),
+            transparent 26%
+          ),
+          linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
+        overflow: hidden;
+      }
+
+      .electro-showcase-head {
+        max-width: 780px;
+        margin: 0 auto 55px;
+      }
+
+      .electro-showcase-kicker {
+        display: inline-block;
+        padding: 8px 18px;
+        border-radius: 999px;
+        background: rgba(37, 99, 235, 0.08);
+        border: 1px solid rgba(37, 99, 235, 0.12);
+        color: #2563eb;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+
+      .electro-showcase-card {
+        position: relative;
+        height: 100%;
+        border-radius: 28px;
+        overflow: hidden;
+        background: rgba(255, 255, 255, 0.82);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border: 1px solid rgba(17, 24, 39, 0.06);
+        box-shadow: 0 18px 45px rgba(15, 23, 42, 0.07);
+        transition: all 0.35s ease;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .electro-showcase-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 24px 55px rgba(37, 99, 235, 0.12);
+      }
+
+      .electro-card-large {
+        min-height: 100%;
+        padding: 42px 36px;
+        /* background: linear-gradient(135deg, #0f172a 0%, #18243d 100%); */
+        background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 100%);
+      }
+
+      .electro-card-large .electro-card-tag {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .electro-card-large .electro-card-btn {
+        background: linear-gradient(135deg, #2563eb, #06b6d4);
+        color: #fff;
+      }
+
+      .electro-card-small,
+      .electro-card-wide {
+        padding: 30px 26px;
+        background: #ffffff;
+      }
+
+      .electro-card-wide {
+        min-height: 240px;
+      }
+
+      .electro-card-content {
+        position: relative;
+        z-index: 2;
+        max-width: 100%;
+      }
+
+      .electro-card-tag {
+        display: inline-block;
+        padding: 7px 14px;
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.3px;
+        text-transform: uppercase;
+        color: #2563eb;
+        background: rgba(37, 99, 235, 0.08);
+        margin-bottom: 14px;
+      }
+
+      .electro-card-content p {
+        font-size: 15px;
+        line-height: 1.8;
+        color: #667085;
+        margin-bottom: 20px;
+      }
+
+      .electro-card-btn,
+      .electro-card-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        font-weight: 700;
+        transition: all 0.3s ease;
+      }
+
+      .electro-card-btn {
+        height: 50px;
+        padding: 0 22px;
+        border-radius: 14px;
+        background: #111827;
+        color: #ffffff;
+      }
+
+      .electro-card-btn:hover {
+        transform: translateY(-2px);
+        color: #ffffff;
+      }
+
+      .electro-card-link {
+        color: #2563eb;
+        position: relative;
+      }
+
+      .electro-card-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 100%;
+        height: 2px;
+        background: currentColor;
+      }
+
+      .electro-card-image {
+        position: relative;
+        z-index: 2;
+        width: 100%;
+      }
+
+      .electro-card-image-double {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 18px;
+        flex-wrap: nowrap;
+        margin-top: 20px;
+      }
+
+      .electro-card-image-double img {
+        display: block;
+        object-fit: contain;
+        transition: transform 0.35s ease;
+      }
+
+      /* First image */
+      .electro-card-image-double .img-main-laptop {
+        width: 48%;
+        max-width: 300px;
+        max-height: 250px;
+      }
+
+      /* Second image */
+      .electro-card-image-double .img-secondary-laptop {
+        width: 48%;
+        max-width: 300px;
+        max-height: 250px;
+      }
+
+      .electro-showcase-card:hover .electro-card-image-double img {
+        transform: scale(1.03);
+      }
+
+      @media (max-width: 991px) {
+        .electro-showcase-section {
+          padding: 85px 0;
+        }
+
+        .electro-showcase-head h2 {
+          font-size: 36px;
+        }
+
+        .electro-card-large,
+        .electro-card-small,
+        .electro-card-wide {
+          padding: 28px 22px;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .electro-showcase-section {
+          padding: 65px 0;
+        }
+
+        .electro-showcase-head {
+          margin-bottom: 35px;
+        }
+
+        .electro-showcase-head h2 {
+          font-size: 28px;
+        }
+
+        .electro-showcase-head p {
+          font-size: 15px;
+        }
+
+        .electro-showcase-card {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .electro-card-content,
+        .electro-card-image {
+          max-width: 100%;
+          width: 100%;
+        }
+
+        .electro-card-image {
+          justify-content: center;
+        }
+
+        .electro-card-image img {
+          max-height: 180px;
+        }
+      }
+      @media (max-width: 991px) {
+        .electro-card-image-double {
+          gap: 14px;
+        }
+
+        .electro-card-image-double .img-main-laptop,
+        .electro-card-image-double .img-secondary-laptop {
+          width: 48%;
+          max-width: 220px;
+          max-height: 170px;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .electro-card-image-double {
+          flex-wrap: wrap;
+          justify-content: center;
+          align-items: center;
+          gap: 16px;
+        }
+
+        .electro-card-image-double .img-main-laptop,
+        .electro-card-image-double .img-secondary-laptop {
+          width: 100%;
+          max-width: 220px;
+          max-height: 150px;
+        }
+      }
+      .featured-cats-box-name-2 {
+        margin: 0 0 10px;
+        margin-top: 0px;
+        margin-bottom: 10px;
+        color: #000000;
+        font-weight: 500;
+        line-height: 1.2;
+        min-height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        margin-top: 16px;
+        margin-bottom: 22px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Scroll Top -->
+    <button id="goTop">
+      <span class="border-progress"></span>
+      <span class="icon icon-arrow-right"></span>
+    </button>
+
+    <div id="wrapper">
+      <?php
+        include 'header.php';
+        ?>
+      <!-- Slider -->
+      <section class="tf-slideshow slider-sportwear slider-default">
+        <div
+          dir="ltr"
+          class="swiper tf-sw-slideshow slider-effect-fade"
+          data-preview="1"
+          data-tablet="1"
+          data-mobile="1"
+          data-centered="false"
+          data-space="0"
+          data-space-mb="0"
+          data-loop="true"
+          data-auto-play="true"
+          data-effect="fade"
+        >
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="slider-wrap">
+                <div class="image">
+                  <img
+                    src="images/company/slider4.png"
+                    data-src="images/company/slider4.png"
+                    alt="slider"
+                    class="lazyload"
+                  />
+                </div>
+                <div class="box-content">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xxl-4 col-md-6 col-12">
+                        <div class="content-slider">
+                          <div class="box-title-slider">
+                            <h2
+                              class="heading display-xl text-white fw-medium fade-item fade-item-1"
+                            >
+                              Power Through Every Workout
+                            </h2>
+                            <p
+                              class="sub text-md text-white fade-item fade-item-2"
+                            >
+                              Stay motivated with durable, stylish, and
+                              breathable sportwear for any activity.
+                            </p>
+                          </div>
+                          <div class="box-btn-slider fade-item fade-item-3">
+                            <a href="" class="tf-btn btn-white hover-primary">
+                              Shop Collection
+                              <i class="icon icon-arr-right"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slider-wrap">
+                <div class="image">
+                  <img
+                    src="images/company/slider5.png"
+                    data-src="images/company/slider5.png"
+                    alt="slider"
+                    class="lazyload"
+                  />
+                </div>
+                <div class="box-content">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xxl-4 col-md-6 col-12">
+                        <div class="content-slider">
+                          <div class="box-title-slider">
+                            <h2
+                              class="heading display-xl text-white fw-medium fade-item fade-item-1"
+                            >
+                              Performance Unleashed
+                            </h2>
+                            <p
+                              class="sub text-md text-white fade-item fade-item-2"
+                            >
+                              Elevate your workout with gear designed for
+                              ultimate comfort and peak performance.
+                            </p>
+                          </div>
+                          <div class="box-btn-slider fade-item fade-item-3">
+                            <a href="" class="tf-btn btn-white hover-primary">
+                              Shop Collection
+                              <i class="icon icon-arr-right"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slider-wrap">
+                <div class="image">
+                  <img
+                    src="images/company/slider6.png"
+                    data-src="images/company/slider6.png"
+                    alt="slider"
+                    class="lazyload"
+                  />
+                </div>
+                <div class="box-content">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-xxl-4 col-md-6 col-12">
+                        <div class="content-slider">
+                          <div class="box-title-slider">
+                            <p
+                              class="heading display-xl text-white fw-medium fade-item fade-item-1"
+                            >
+                              Style Meets Function
+                            </p>
+                            <p
+                              class="sub text-md text-white fade-item fade-item-2"
+                            >
+                              Discover sportswear that blends style and
+                              practicality, perfect for both the gym and the
+                              street.
+                            </p>
+                          </div>
+                          <div class="box-btn-slider fade-item fade-item-3">
+                            <a
+                              href=""
+                              class="tf-btn btn-white hover-primary hover-icon d-inline-flex"
+                            >
+                              Shop Collection
+                              <i class="icon icon-arr-right"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="wrap-pagination">
+            <div class="container">
+              <div
+                class="sw-dots style-white border-red sw-pagination-slider justify-content-center"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Slider -->
+      <!-- Marquee -->
+      <div class="marquee-sale bg-light-green-2">
+        <div class="marquee-wrapper">
+          <div class="initial-child-container">
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <!-- 2 -->
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <!-- 3 -->
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <!-- 4 -->
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <!-- 5 -->
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <!-- 6 -->
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <!-- 7 -->
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">50% Off On Selected Items</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+            <div class="marquee-child-item">
+              <p class="display-xs fw-medium">New Arrival</p>
+            </div>
+            <div class="marquee-child-item">
+              <i class="icon-flash-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /Marquee -->
+      <section class="brand-strip-section">
+        <div class="container">
+          <div class="brand-strip-wrap">
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo1.png"
+                alt="Sony"
+                class="brand-strip-logo"
+              />
+            </a>
+
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo2.png"
+                alt="Samsung"
+                class="brand-strip-logo"
+              />
+            </a>
+
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo3.png"
+                alt="Apple"
+                class="brand-strip-logo"
+              />
+            </a>
+
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo4.png"
+                alt="Bose"
+                class="brand-strip-logo"
+              />
+            </a>
+
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo5.png"
+                alt="BPL"
+                class="brand-strip-logo"
+              />
+            </a>
+
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo6.png"
+                alt="LG"
+                class="brand-strip-logo"
+              />
+            </a>
+
+            <a href="#" class="brand-strip-item">
+              <img
+                src="images/company/company-logo7.png"
+                alt="LGO"
+                class="brand-strip-logo"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- <section class="category-shortcuts-section">
+            <div class="container">
+                <h2 class="category-shortcuts-title">Category Shortcuts</h2>
+        
+                <div class="category-shortcuts-row">
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/ac.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">AC</span>
+                    </a>
+        
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/fans.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">Fans</span>
+                    </a>
+        
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/led.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">LED</span>
+                    </a>
+        
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/tv.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">TV</span>
+                    </a>
+        
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/kitchen.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">Kitchen</span>
+                    </a>
+        
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/fridge.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">Fridge</span>
+                    </a>
+        
+                    <a href="#" class="category-shortcut-card">
+                        <span class="category-shortcut-icon-wrap">
+                            <img src="images/icons/smart-devices.png" alt="" class="category-shortcut-icon">
+                        </span>
+                        <span class="category-shortcut-label">Smart Devices</span>
+                    </a>
+                </div>
+            </div>
+        </section> -->
+      <section class="featured-cats-box-section">
+        <div class="container">
+          <div class="featured-cats-box-head">
+            <h2 class="featured-categories-title mt-10 section-title">
+              Featured Categories
+            </h2>
+          </div>
+
+          <div class="featured-cats-box-grid">
+            <a href="#" class="featured-cats-box-card">
+              <div class="featured-cats-box-card-inner">
+                <h6 class="featured-cats-box-name">Smartphones</h6>
+                <div class="featured-cats-box-img-wrap">
+                  <img
+                    src="images/company/Featured1.png"
+                    alt="Smartphones"
+                    class="featured-cats-box-img"
+                  />
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="featured-cats-box-card">
+              <div class="featured-cats-box-card-inner">
+                <h6 class="featured-cats-box-name">Laptops</h6>
+                <div class="featured-cats-box-img-wrap">
+                  <img
+                    src="images/company/Featured2.png"
+                    alt="Laptops"
+                    class="featured-cats-box-img"
+                  />
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="featured-cats-box-card">
+              <div class="featured-cats-box-card-inner">
+                <h6 class="featured-cats-box-name">Smart Watches</h6>
+                <div class="featured-cats-box-img-wrap">
+                  <img
+                    src="images/company/Featured3.png"
+                    alt="Smart Watches"
+                    class="featured-cats-box-img"
+                  />
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="featured-cats-box-card">
+              <div class="featured-cats-box-card-inner">
+                <h6 class="featured-cats-box-name">Headphones</h6>
+                <div class="featured-cats-box-img-wrap">
+                  <img
+                    src="images/company/Featured4.png"
+                    alt="Headphones"
+                    class="featured-cats-box-img"
+                  />
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="featured-cats-box-card">
+              <div class="featured-cats-box-card-inner">
+                <h6 class="featured-cats-box-name">Home Appliances</h6>
+                <div class="featured-cats-box-img-wrap">
+                  <img
+                    src="images/company/Featured5.png"
+                    alt="Home Appliances"
+                    class="featured-cats-box-img"
+                  />
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="featured-cats-box-card">
+              <div class="featured-cats-box-card-inner">
+                <h6 class="featured-cats-box-name">Gaming</h6>
+                <div class="featured-cats-box-img-wrap">
+                  <img
+                    src="images/company/Featured6.png"
+                    alt="Gaming"
+                    class="featured-cats-box-img"
+                  />
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="featured-categories-section">
+        <div class="container mt-10">
+          <h2
+            class="featured-categories-title mb-10 pb-10 mt-10 section-title justify-content-center text-center"
+          >
+          Smart Solutions for Every Space
+          </h2>
+
+          <div class="featured-categories-grid pt-10 mt-10">
+            <!-- Large Card -->
+            <a href="#" class="featured-category-card large">
+              <img
+                src="images/company/Coolingsolutions.png"
+                alt="Cooling Solutions"
+              />
+              <div class="featured-category-content">
+                <h3 class="featured-category-name">Cooling Solutions</h3>
+                <span
+                  class="tf-btn btn-dark2 animate-btn"
+                  style="width: 36% !important"
+                  >Shop Now</span
+                >
+              </div>
+            </a>
+
+            <!-- Small Card 1 -->
+            <a href="#" class="featured-category-card small">
+              <img src="images/company/Smart-Living.png" alt="Smart Living" />
+              <div class="featured-category-content">
+                <h3 class="featured-category-name">Smart Living</h3>
+              </div>
+            </a>
+
+            <!-- Small Card 2 -->
+            <a href="#" class="featured-category-card small">
+              <img src="images/company/Kitchen.png" alt="Kitchen" />
+              <div class="featured-category-content">
+                <h3 class="featured-category-name">Kitchen</h3>
+              </div>
+            </a>
+
+            <!-- Small Card 3 -->
+            <a href="#" class="featured-category-card small">
+              <img
+                src="images/company/Kitchen-Appliances.png"
+                alt="Kitchen Appliances"
+              />
+              <div class="featured-category-content">
+                <h3 class="featured-category-name">Kitchen Appliances</h3>
+              </div>
+            </a>
+
+            <!-- Small Card 4 -->
+            <a href="#" class="featured-category-card small">
+              <img src="images/company/Lighting.png" alt="Lighting" />
+              <div class="featured-category-content">
+                <h3 class="featured-category-name">Lighting</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- Banner Collection-->
+      <section class="best-selling-section">
+        <div class="container">
+          <div class="best-selling-head">
+            <h2
+              class="featured-categories-title mt-10 mb-5 section-title text-center"
+            >
+              Best Selling Products
+            </h2>
+          </div>
+
+          <div class="best-selling-grid">
+            <!-- Card 1 -->
+            <div class="best-selling-card">
+
+                <img
+                  src="images/company/BestSelling1.png"
+                  alt="Smart Air Cooler"
+                  class="best-selling-image"
+                />
+
+              <div class="best-selling-body">
+                <h3 class="featured-cats-box-name-2">
+                  Smart Air Cooler with Powerful Cooling
+                </h3>
+
+                <div class="best-selling-price-row">
+                  <span class="best-selling-price">₹14,999</span>
+                  <span class="best-selling-old-price">₹18,999</span>
+                </div>
+                <div class="best-selling-actions">
+                  <a href="#" class="tf-btn btn-dark2 animate-btn">Shop Now</a>
+                  <a href="#" class="best-selling-btn secondary"
+                    >View Details</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="best-selling-card">
+              <div class="best-selling-image-wrap">
+                <img
+                  src="images/company/BestSelling2.png"
+                  alt="Inverter Refrigerator"
+                  class="best-selling-image"
+                />
+              </div>
+              <div class="best-selling-body">
+                <h3 class="featured-cats-box-name-2">
+                  Inverter Refrigerator for Smart Kitchens
+                </h3>
+
+                <div class="best-selling-price-row">
+                  <span class="best-selling-price">₹28,499</span>
+                  <span class="best-selling-old-price">₹33,990</span>
+                </div>
+                <div class="best-selling-actions">
+                  <a href="#" class="tf-btn btn-dark2 animate-btn">Shop Now</a>
+                  <a href="#" class="best-selling-btn secondary"
+                    >View Details</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="best-selling-card">
+              <div class="best-selling-image-wrap">
+                <img
+                  src="images/company/BestSelling3.png"
+                  alt="Smart LED TV"
+                  class="best-selling-image"
+                />
+              </div>
+              <div class="best-selling-body">
+                <h3 class="featured-cats-box-name-2">
+                  Ultra HD Smart LED TV for Home Entertainment
+                </h3>
+
+                <div class="best-selling-price-row">
+                  <span class="best-selling-price">₹36,999</span>
+                  <span class="best-selling-old-price">₹42,499</span>
+                </div>
+                <div class="best-selling-actions">
+                  <a href="#" class="tf-btn btn-dark2 animate-btn">Shop Now</a>
+                  <a href="#" class="best-selling-btn secondary"
+                    >View Details</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="best-selling-card">
+              <div class="best-selling-image-wrap">
+                <img
+                  src="images/company/BestSelling4.png"
+                  alt="Premium Washing Machine"
+                  class="best-selling-image"
+                />
+              </div>
+              <div class="best-selling-body">
+                <h3 class="featured-cats-box-name-2">
+                  Premium Washing Machine with Smart Features
+                </h3>
+
+                <div class="best-selling-price-row">
+                  <span class="best-selling-price">₹24,990</span>
+                  <span class="best-selling-old-price">₹29,490</span>
+                </div>
+                <div class="best-selling-actions">
+                  <a href="#" class="tf-btn btn-dark2 animate-btn">Shop Now</a>
+                  <a href="#" class="best-selling-btn secondary"
+                    >View Details</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Banner Collection-->
+      <section class="why-premium-section">
+        <div class="container">
+          <div class="why-premium-wrap">
+            <div class="why-premium-grid">
+              <!-- Left -->
+              <div class="why-premium-left">
+                <div>
+                  <span class="why-premium-kicker">
+                    ★ Trusted Shopping Experience
+                  </span>
+
+                  <h2 class="featured-categories-title mt-10 section-title">
+                    Why Choose Us
+                  </h2>
+
+                  <p class="why-premium-text">
+                    Discover a smarter way to shop with carefully curated
+                    products, dependable service, and a premium buying
+                    experience designed for modern lifestyles. From trusted
+                    brands to seamless support, every detail is built to give
+                    your home the upgrade it deserves.
+                  </p>
+
+                  <div class="why-premium-actions">
+                    <a href="#" class="tf-btn btn-dark2 animate-btn"
+                      >Explore Collection</a
+                    >
+                    <a href="#" class="why-premium-btn secondary">Learn More</a>
+                  </div>
+                </div>
+
+                <div class="why-premium-mini">
+                  <span class="why-premium-mini-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"
+                      />
+                      <path d="M9 12l2 2 4-4" />
+                    </svg>
+                  </span>
+                  <span
+                    >Authentic products, better value, reliable delivery, and
+                    customer-first service — all in one premium platform.</span
+                  >
+                </div>
+              </div>
+
+              <!-- Right -->
+              <div class="why-premium-right">
+                <div class="why-premium-card">
+                  <div class="why-premium-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"
+                      />
+                      <path d="M9 12l2 2 4-4" />
+                    </svg>
+                  </div>
+                  <h3 class="why-premium-card-title">Genuine Brand Products</h3>
+                  <p class="why-premium-card-text">
+                    We bring authentic electronics and appliances from trusted
+                    names so you shop with total confidence.
+                  </p>
+                </div>
+
+                <div class="why-premium-card">
+                  <div class="why-premium-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect x="4" y="5" width="16" height="14" rx="2" />
+                      <path d="M8 9h8M8 13h5" />
+                    </svg>
+                  </div>
+                  <h3 class="why-premium-card-title">
+                    Easy EMI & Smart Pricing
+                  </h3>
+                  <p class="why-premium-card-text">
+                    Flexible payment options and competitive pricing help you
+                    upgrade your lifestyle without compromise.
+                  </p>
+                </div>
+
+                <div class="why-premium-card">
+                  <div class="why-premium-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M3 7h11v8H3z" />
+                      <path d="M14 10h3l3 3v2h-6z" />
+                      <circle cx="7" cy="17" r="2" />
+                      <circle cx="17" cy="17" r="2" />
+                    </svg>
+                  </div>
+                  <h3 class="why-premium-card-title">
+                    Fast & Reliable Delivery
+                  </h3>
+                  <p class="why-premium-card-text">
+                    Timely shipping, smooth order handling, and dependable
+                    service from checkout to doorstep.
+                  </p>
+                </div>
+
+                <div class="why-premium-card">
+                  <div class="why-premium-icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path d="M12 6v6l4 2" />
+                      <circle cx="12" cy="12" r="9" />
+                    </svg>
+                  </div>
+                  <h3 class="why-premium-card-title">
+                    Support That Stays With You
+                  </h3>
+                  <p class="why-premium-card-text">
+                    From product guidance to post-purchase help, our team
+                    ensures a smooth premium experience.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="electro-showcase-section">
+        <div class="container">
+          <div class="electro-showcase-head text-center">
+            <!-- <span class="electro-showcase-kicker">Featured Collection</span> -->
+            <h2 class="featured-categories-title mt-10 section-title">
+              Smart Electronics for Every Lifestyle
+            </h2>
+            <!-- <p>
+              Explore our handpicked collection of high-performance gadgets,
+              everyday essentials, and premium tech accessories designed for
+              work, entertainment, and modern living.
+            </p> -->
+          </div>
+
+          <div class="row g-4">
+            <!-- Large card -->
+            <div class="col-lg-6">
+              <div class="electro-showcase-card electro-card-large">
+                <div class="electro-card-content">
+                  <h2 class="featured-categories-title mt-10 section-title">
+                    Next-Gen Laptops
+                  </h2>
+                  <p>
+                    Powerful performance, sleek design, and reliable speed for
+                    work, study, and creativity. Experience seamless
+                    multitasking, long-lasting battery life, and cutting-edge
+                    features built to handle everything from everyday tasks to
+                    high-performance computing.
+                  </p>
+                  <a href="#" class="tf-btn btn-dark2 animate-btn"
+                    >Explore More</a
+                  >
+                  <div
+                    class="electro-card-image electro-card-image-double mt-3"
+                  >
+                    <img
+                      src="images/new-images/laptop-left.png"
+                      alt="Laptop"
+                      class="img-main-laptop"
+                    />
+                    <img
+                      src="images/new-images/left-big.png"
+                      alt="Laptop Feature"
+                      class="img-secondary-laptop"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Side cards -->
+            <div class="col-lg-6">
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="electro-showcase-card electro-card-small">
+                    <div class="electro-card-content">
+                      <span class="electro-card-tag">Trending</span>
+                      <h3 class="why-premium-card-title">Smartphones</h3>
+                      <p>
+                        Capture, connect, and stay ahead with advanced mobile
+                        technology.
+                      </p>
+                    </div>
+                    <div class="electro-card-image align-content-end">
+                      <img src="images/new-images/3.png" alt="Smartphones" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="electro-showcase-card electro-card-small">
+                    <div class="electro-card-content">
+                      <span class="electro-card-tag">Best Audio</span>
+                      <h3 class="why-premium-card-title">Headphones</h3>
+                      <p>
+                        Immersive sound quality with style, comfort, and
+                        wireless freedom.
+                      </p>
+                    </div>
+                    <div class="electro-card-image align-content-end">
+                      <img src="images/new-images/2.png" alt="Headphones" />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="electro-showcase-card electro-card-wide">
+                    <div class="electro-card-content">
+                      <span class="electro-card-tag">Smart Living</span>
+                      <h3 class="why-premium-card-title">
+                        Accessories & Gadgets
+                      </h3>
+                      <p>
+                        Upgrade your setup with smart watches, chargers,
+                        speakers, accessories, and must-have devices built for
+                        convenience and performance.
+                      </p>
+                      <a href="#" class="tf-btn btn-dark2 animate-btn"
+                        >Shop Now</a
+                      >
+                    </div>
+                    <div class="electro-card-image align-content-center">
+                      <img src="images/new-images/all.png" alt="Accessories" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-5">
+        <div class="why-premium-bottom">
+          <div class="why-premium-stat">
+            <span
+              class="why-premium-stat-number"
+              data-target="10"
+              data-suffix="K+"
+              >10K+</span
+            >
+            <span class="why-premium-stat-label">Happy Shoppers</span>
+          </div>
+
+          <div class="why-premium-stat">
+            <span
+              class="why-premium-stat-number"
+              data-target="150"
+              data-suffix="+"
+              >150+</span
+            >
+            <span class="why-premium-stat-label">Top Brands</span>
+          </div>
+
+          <div class="why-premium-stat">
+            <span
+              class="why-premium-stat-number"
+              data-target="24"
+              data-suffix="/7"
+              >24/7</span
+            >
+            <span class="why-premium-stat-label">Customer Support</span>
+          </div>
+
+          <div class="why-premium-stat">
+            <span
+              class="why-premium-stat-number"
+              data-target="100"
+              data-suffix="%"
+              >100%</span
+            >
+            <span class="why-premium-stat-label">Trusted Products</span>
+          </div>
+        </div>
+      </section>
+      <section class="promo-sale-section">
+        <div class="container">
+          <div class="promo-sale-banner">
+            <img
+              src="images/company/bg1.png"
+              alt="Summer Smart Sale"
+              class="promo-sale-image"
+            />
+
+            <div class="promo-sale-content">
+              <h2
+                class="featured-categories-title mt-10 section-title text-light"
+              >
+                Summer Smart Sale<br />
+                Up to <strong>40% OFF</strong>
+              </h2>
+
+              <p class="promo-sale-subtitle">Smart Appliances</p>
+
+              <a href="#" class="tf-btn btn-dark2 animate-btn">Shop Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <?php
+        include 'testimonial.php';
+        ?>
+    <section class="mt-5">
+      <?php
+      include 'contact-form.php';
+      ?>
+    </section>
+      <!-- Footer -->
+      <?php
+        include 'footer.php';
+        ?>
+      <!-- /Footer -->
+    </div>
+
+    <!-- Javascript -->
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/bootstrap-select.min.js"></script>
+    <script src="js/lazysize.min.js"></script>
+    <script src="js/count-down.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/multiple-modal.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const statsSection = document.querySelector(".why-premium-bottom");
+        const counters = document.querySelectorAll(".why-premium-stat-number");
+        let started = false;
+
+        function animateCounter(counter) {
+          const target = parseInt(counter.getAttribute("data-target"), 10);
+          const suffix = counter.getAttribute("data-suffix") || "";
+          const duration = 1800;
+          const startTime = performance.now();
+
+          function updateCounter(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+
+            const currentValue = Math.floor(progress * target);
+            counter.textContent = currentValue + suffix;
+
+            if (progress < 1) {
+              requestAnimationFrame(updateCounter);
+            } else {
+              counter.textContent = target + suffix;
+            }
+          }
+
+          requestAnimationFrame(updateCounter);
+        }
+
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting && !started) {
+                started = true;
+                counters.forEach(function (counter) {
+                  animateCounter(counter);
+                });
+              }
+            });
+          },
+          {
+            threshold: 0.35,
+          }
+        );
+
+        if (statsSection) {
+          observer.observe(statsSection);
+        }
+      });
+    </script>
+  </body>
+</html>
